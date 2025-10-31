@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.MealMate" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="colorPrimaryVariant">@color/brand_primary_dark</item>
+
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/brand_secondary</item>
+        <item name="colorSecondaryVariant">@color/brand_secondary_dark</item>
+
+        <!-- Status bar color -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        
+        <!-- Navigation bar -->
+        <item name="android:navigationBarColor">@color/background</item>
+        
+        <!-- Background colors -->
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnBackground">@color/on_background</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        
+        <!-- Text colors -->
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+        
+        <!-- Shape appearance -->
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.MealMate.SmallComponent</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.MealMate.MediumComponent</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.MealMate.LargeComponent</item>
+
+        <!-- Typography -->
+        <item name="textAppearanceDisplayLarge">@style/TextAppearance.MealMate.Display</item>
+        <item name="textAppearanceHeadline1">@style/TextAppearance.MealMate.Headline1</item>
+        <item name="textAppearanceHeadline2">@style/TextAppearance.MealMate.Headline2</item>
+        <item name="textAppearanceSubtitle1">@style/TextAppearance.MealMate.Subtitle1</item>
+        <item name="textAppearanceSubtitle2">@style/TextAppearance.MealMate.Subtitle2</item>
+        <item name="textAppearanceBody1">@style/TextAppearance.MealMate.Body1</item>
+        <item name="textAppearanceBody2">@style/TextAppearance.MealMate.Body2</item>
+        <item name="textAppearanceButton">@style/TextAppearance.MealMate.Button</item>
+        <item name="textAppearanceCaption">@style/TextAppearance.MealMate.Caption</item>
+        <item name="textAppearanceOverline">@style/TextAppearance.MealMate.Overline</item>
+
+        <!-- Bottom Navigation theme -->
+        <item name="bottomNavigationStyle">@style/Widget.Material3.BottomNavigationView</item>
+    </style>
+
+    <!-- Shape Appearances -->
+    <style name="ShapeAppearance.MealMate.SmallComponent" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8dp</item>
+    </style>
+
+    <style name="ShapeAppearance.MealMate.MediumComponent" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="ShapeAppearance.MealMate.LargeComponent" parent="ShapeAppearance.Material3.LargeComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+</resources>

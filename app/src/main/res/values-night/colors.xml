@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme Colors -->
+    <color name="background">#121212</color>
+    <color name="surface">#242424</color>
+    <color name="surface_variant">#333333</color>
+    <color name="on_primary">#121212</color>
+    <color name="on_secondary">#121212</color>
+    <color name="on_background">#FFFFFF</color>
+    <color name="on_surface">#FFFFFF</color>
+    <color name="on_surface_variant">#B0B0B0</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="text_hint">#808080</color>
+    <color name="text_disabled">#666666</color>
+
+    <!-- Dividers & Borders -->
+    <color name="divider">#424242</color>
+    <color name="border">#666666</color>
+
+    <!-- Overlay Colors -->
+    <color name="scrim">#B3000000</color>
+    <color name="surface_overlay">#0DFFFFFF</color>
+</resources> 

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Colors -->
+
+    <!-- Primary -->
+    <color name="brand_primary">#FF7043</color>
+    <color name="brand_primary_dark">#E64A19</color>
+    <color name="brand_primary_light">#FFB74D</color>
+
+    <!-- Secondary -->
+    <color name="brand_secondary">#4CAF50</color>
+    <color name="brand_secondary_dark">#388E3C</color>
+    <color name="brand_secondary_light">#81C784</color>
+
+    <!-- Status Colors -->
+    <color name="success">#66BB6A</color>
+    <color name="error">#F44336</color>
+    <color name="warning">#FFA726</color>
+    <color name="info">#29B6F6</color>
+
+    <color name="white">#FFFFFF</color>
+
+    <!-- Theme Colors -->
+    <color name="background">#FFFFFF</color>
+    <color name="surface">#F5F5F5</color>
+    <color name="surface_variant">#EEEEEE</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="on_background">#212121</color>
+    <color name="on_surface">#212121</color>
+    <color name="on_surface_variant">#757575</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#9E9E9E</color>
+    <color name="text_disabled">#BDBDBD</color>
+
+    <!-- Dividers & Borders -->
+    <color name="divider">#E0E0E0</color>
+    <color name="border">#BDBDBD</color>
+
+    <!-- Overlay Colors -->
+    <color name="scrim">#99000000</color>
+    <color name="surface_overlay">#0D000000</color>
+</resources>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Meal Mate</string>
+    
+    <!-- Splash Screen -->
+    <string name="app_logo">App Logo</string>
+    
+    <!-- Welcome Screen -->
+    <string name="welcome_image">Welcome Image</string>
+    <string name="welcome_title">Welcome to Meal Mate</string>
+    <string name="welcome_message">Plan your meals, create shopping lists, and share recipes with your family</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="log_in">Log In</string>
+
+    <!-- Login Screen -->
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="login_subtitle">Sign in to continue your meal planning journey</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="back">Back</string>
+
+    <!-- Sign Up Screen -->
+    <string name="create_account">Create Account</string>
+    <string name="signup_subtitle">Join MealMate to start your meal planning journey</string>
+    <string name="full_name">Full Name</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="terms_and_conditions">By signing up, you agree to our Terms of Service and Privacy Policy</string>
+    <string name="passwords_dont_match">Passwords don\'t match</string>
+    <string name="account_created">Account created successfully!</string>
+
+    <!-- Forgot Password Screen -->
+    <string name="forgot_password_message">Enter your email address and we\'ll send you instructions to reset your password</string>
+    <string name="reset_password">Reset Password</string>
+
+    <!-- Progress Dialog -->
+    <string name="please_wait">Please wait…</string>
+
+    <!-- Dashboard Menu -->
+    <string name="home">Home</string>
+    <string name="recipes">Recipes</string>
+    <string name="meal_planner">Meal Planner</string>
+    <string name="profile">Profile</string>
+    <string name="my_recipes">My Recipes</string>
+
+    <!-- Sort Options -->
+    <string-array name="sort_options">
+        <item>Name</item>
+        <item>Prep Time</item>
+        <item>Cook Time</item>
+        <item>Ingredients</item>
+    </string-array>
+
+    <!-- Ingredient Categories -->
+    <string-array name="ingredient_categories">
+        <item>Vegetables</item>
+        <item>Fruits</item>
+        <item>Meat</item>
+        <item>Seafood</item>
+        <item>Dairy</item>
+        <item>Grains</item>
+        <item>Spices</item>
+        <item>Herbs</item>
+        <item>Condiments</item>
+        <item>Other</item>
+    </string-array>
+
+    <!-- Cart -->
+    <string name="cart_icon">Cart Icon</string>
+    <string name="shopping_cart">Shopping Cart</string>
+    <string name="cart_empty_text">Your cart is empty. Add items using the + button below.</string>
+    <string name="add_item">Add Item</string>
+    <string name="clear_cart">Clear Cart</string>
+    <string name="delegate_list">Delegate Shopping List</string>
+    <string name="import_ingredients">Import Ingredients</string>
+    <string name="cart_menu">Shopping Cart Menu</string>
+
+    <!-- Meal Planner Fragment -->
+    <string name="planned_meals">Planned Meals</string>
+
+    <!-- Recipe Item -->
+    <string name="recipe_image">Recipe Image</string>
+
+    <!-- Profile Fragment -->
+    <string name="username">User Name</string>
+    <string name="meals_planned">Meals Planned</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="logout">Logout</string>
+
+    <!--    item base list-->
+    <string name="edit_item">Edit item</string>
+    <string name="remover_item">Remove item</string>
+</resources>

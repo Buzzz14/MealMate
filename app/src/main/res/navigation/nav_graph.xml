@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_home">
+
+    <!-- Home fragment with its layout and label -->
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="edu.sushan.mealmate.ui.fragments.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home" />
+
+    <!-- Recipes fragment with a navigation action to RecipeDetailFragment -->
+    <fragment
+        android:id="@+id/navigation_recipes"
+        android:name="edu.sushan.mealmate.ui.fragments.RecipesFragment"
+        android:label="Recipes"
+        tools:layout="@layout/fragment_recipes" >
+        <!-- Action for navigating from Recipes to RecipeDetail -->
+        <action
+            android:id="@+id/action_navigation_recipes_to_recipeDetail"
+            app:destination="@id/recipeDetailFragment" />
+    </fragment>
+
+    <!-- My Recipes fragment with a navigation action to RecipeDetailFragment -->
+    <fragment
+        android:id="@+id/navigation_my_recipes"
+        android:name="edu.sushan.mealmate.ui.fragments.MyRecipesFragment"
+        android:label="My Recipes"
+        tools:layout="@layout/fragment_my_recipes" >
+        <!-- Action for navigating from My Recipes to RecipeDetail -->
+        <action
+            android:id="@+id/action_navigation_my_recipes_to_recipeDetail"
+            app:destination="@id/recipeDetailFragment" />
+    </fragment>
+
+    <!-- Meal Planner fragment with its layout and label -->
+    <fragment
+        android:id="@+id/navigation_meal_planner"
+        android:name="edu.sushan.mealmate.ui.fragments.MealPlannerFragment"
+        android:label="Meal Planner"
+        tools:layout="@layout/fragment_meal_planner" />
+
+    <!-- Profile fragment with its layout and label -->
+    <fragment
+        android:id="@+id/navigation_profile"
+        android:name="edu.sushan.mealmate.ui.fragments.ProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_profile" />
+
+    <!-- Recipe Detail fragment with an argument for recipeId -->
+    <fragment
+        android:id="@+id/recipeDetailFragment"
+        android:name="edu.sushan.mealmate.ui.fragments.RecipeDetailFragment"
+        android:label="Recipe Details"
+        tools:layout="@layout/fragment_recipe_detail">
+        <!-- Argument for passing recipeId to the RecipeDetailFragment -->
+        <argument
+            android:name="recipeId"
+            app:argType="string" />
+    </fragment>
+
+    <!-- Action for navigating from Home to RecipeDetailFragment -->
+    <action
+        android:id="@+id/action_navigation_home_to_recipeDetail"
+        app:destination="@id/recipeDetailFragment" />
+
+</navigation> 

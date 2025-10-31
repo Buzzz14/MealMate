@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "150205011830",
+    "project_id": "mealmate-13a08",
+    "storage_bucket": "mealmate-13a08.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:150205011830:android:a908e8fec6c4eece174c57",
+        "android_client_info": {
+          "package_name": "edu.sushan.mealmate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQ8JBXCmJjXYO4paWRRqJQzFToNq2wZYk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
